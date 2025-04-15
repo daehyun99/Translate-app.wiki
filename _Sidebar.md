@@ -6,7 +6,8 @@
 
 # Prompt Engineering
 - [Prompt](https://github.com/daehyun99/Translate-app/wiki/Prompt)
-- [Prompt-log](https://github.com/daehyun99/Translate-app/wiki/Prompt-log)
+- [Prompt-test1](https://github.com/daehyun99/Translate-app/wiki/Prompt-test1)
+- [Prompt-version](https://github.com/daehyun99/Translate-app/wiki/Prompt-version)
 
 # 🎨 Frontend
 - [Front-end](https://github.com/daehyun99/Translate-app/wiki/Front-end)

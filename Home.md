@@ -1,4 +1,5 @@
 ## Documents
-- [Project-Manage]()
-- [Front-end]()
-- [Back-end]()
+- [Project-Manage](https://github.com/daehyun99/Translate-app/wiki/Project)
+- [Prompt](https://github.com/daehyun99/Translate-app/wiki/Prompt)
+- [Front-end](https://github.com/daehyun99/Translate-app/wiki/Front-end)
+- [Back-end](https://github.com/daehyun99/Translate-app/wiki/Back-end)

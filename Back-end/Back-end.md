@@ -1,3 +1,4 @@
+# Milesthone
 ## 시맨틱 버전닝(SemVer)
 - `MAJOR.MINOR.PATCH` 형태로 구성됨.
     - `MAJOR` (X.0.0)
@@ -15,7 +16,7 @@
         - 기존 기능과 하위 호환됨
         - 예: 1.1.1 → 1.1.2
 
-## 진행상황
+## 진행 상황
 - ~~[v0.1.0](https://github.com/daehyun99/Using-AI-Tools/milestone/1)~~
 - ~~[v0.2.0](https://github.com/daehyun99/Using-AI-Tools/milestone/2)~~
 - ~~[v0.3.0](https://github.com/daehyun99/Using-AI-Tools/milestone/4)~~

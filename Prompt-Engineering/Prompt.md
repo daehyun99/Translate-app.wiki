@@ -5,17 +5,10 @@
 ### 정성적 평가
 - 사용자 UseCase에 기반한 평가
     - UseCase 확보방법 및 계획 필요
-        - [방법1](https://github.com/daehyun99/Using-AI-Tools-Front/wiki/PROJECT-MANAGE(v1.0.0)#%EC%9A%94%EA%B5%AC%EC%82%AC%ED%95%AD-%EB%B6%84%EC%84%9D)
+        - ~~[방법1](https://github.com/daehyun99/Using-AI-Tools-Front/wiki/PROJECT-MANAGE(v1.0.0)#%EC%9A%94%EA%B5%AC%EC%82%AC%ED%95%AD-%EB%B6%84%EC%84%9D)~~
             - 사용자 모집을 위한 홍보방법 및 계획 필요
         - 방법2
     - UseCase 평가방법 및 계획 필요
-
-## 버전 관리
-### v0.0.1
-- [링크](https://github.com/daehyun99/Using-AI-Tools/blob/main/app/prompt/translate__prompt001.txt)
-
-### v0.0.2
-- [링크](https://github.com/daehyun99/Using-AI-Tools/blob/main/app/prompt/translate__prompt002.txt)
 
 | 원문(번역 성능 평가를 위한 샘플) | 이전 버전 번역 결과 | 현재 버전 번역 결과 |
 | ----- | ----- | ----- |
