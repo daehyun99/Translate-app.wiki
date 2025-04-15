@@ -3,16 +3,16 @@
 
 # Project-Manage
 - [Proeject](/Project-Manage/Project.md)
-- [Milestone](/Project-Manage/MILESTONE.md)
+- [Milestone](/Project-Manage/Milestone.md)
 
 # Prompt Engineering
 - [Prompt](/Prompt-Engineering/Prompt.md)
-- [Milestone]()
-- [Prompt-log]()
+- [Milestone](/Prompt-Engineering/Milestone.md)
+- [Prompt-log](/Prompt-Engineering/Prompt-log.md)
 
 # 🎨 Frontend
 - [Front-end](/Front-end/Front-end.md)
-- [Milestone]()
+- [Milestone](/Front-end/Milestone.md)
 - [VIBE-CODING](/Front-end/VIBE-CODING.md)
 
 # 🛠️ Backend
