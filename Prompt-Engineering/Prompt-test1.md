@@ -13,12 +13,23 @@ Up to 2.5 million tokens per day across gpt-4.1-mini, gpt-4.1-nano, gpt-4o-mini,
 Usage beyond these limits, as well as usage for other models, will be billed at standard rates. Some limitations apply. 
 ```
 
-## 세부 계획
-| 일자 | 목표 | 논문 정보 | 프롬프트 버전 | 번역 엔진1 | 번역 엔진2 |
-| --- | --- | --- | --- | --- | --- |
-| 2024.04 | 프롬프트로 번역 품질 향상 가능성 확인 | Attentions Is All You Need | 002 | DeepL | GPT-4o |
-| 2024.04 | LLM 모델에 따른 번역 품질 향상 가능성 확인 | BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding | 002 | GPT-4o | GPT-4.1 |
-| 2024.04 | LLM 모델 경량화 및 프롬프트에 따른 번역 품질 향상 가능성 확인 | RoBERTa: A Robustly Optimized BERT Pretraining Approach | 003 | GPT-4.1 | GPT-4.1-mini |
-| 2024.04 | LLM 모델 경량화 및 프롬프트에 따른 번역 품질 향상 가능성 확인 | ALBERT: A Lite BERT for Self-supervised Learning of Language Representations | 005 | GPT-4.1-mini | GPT-4.1-nano |
-| 2024.04 | 최신 LLM 모델에 따른 번역 품질 향상 가능성 확인 | Improving Language Understanding by Generative Pre-Training | 006 | gpt-4.5-preview | o1 |
-- LLaMA
+## 번역 모델에 따른
+| 테스트 날짜 | 번역 모델1 | 번역 모델2 | 프롬프트 버전 | 목표 | 평가 | 링크 |
+| --- | --- | --- | --- | --- | --- | --- |
+| - | - | - | - | - | - | - |
+
+## 프롬프트에 따른
+| 테스트 날짜 | 프롬프트 버전1 | 프롬프트 버전2 | 번역 모델 | 개선 사항 | 평가 | 링크 |
+| --- | --- | --- | --- | --- | --- | --- |
+| 2024.04.13 | 001 | 002 | GPT-4o | (1) 가독성 향상을 위해 고유명사를 원문 형태로 제공함. (2) 번역 일관성 확보를 위한 퓨샷 프롬프팅 적용. | (1) 번역할 단어와 번역하지 않을 단어를 명확히 구분할 수 있는 기준이 필요함. (2) 번역 일관성이 아직 충분히 확보되지 않음. | - |
+| 2024.04.16 | 002 | 003 | GPT-4o | (1) 가독성 향상을 위해 AI 관련 기술용어를 원문 형태로 제공함. | - | [링크](https://drive.google.com/file/d/1vkkYL0FPmcJYqbPDghfC-lms-68QwWmZ/view?usp=sharing) |
+
+
+## 번역 모델 종류
+- DeepL
+- GPT-4o
+- GPT-4.1
+- GPT-4.1-mini
+- GPT-4.1-nano
+- gpt-4.5-preview
+- o1
