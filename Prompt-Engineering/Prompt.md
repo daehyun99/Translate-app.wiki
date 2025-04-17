@@ -7,7 +7,8 @@
     - UseCase 확보방법 및 계획 필요
         - ~~[방법1](https://github.com/daehyun99/Using-AI-Tools-Front/wiki/PROJECT-MANAGE(v1.0.0)#%EC%9A%94%EA%B5%AC%EC%82%AC%ED%95%AD-%EB%B6%84%EC%84%9D)~~
             - 사용자 모집을 위한 홍보방법 및 계획 필요
-        - [방법2](https://github.com/daehyun99/Translate-app/wiki/Prompt-test1)
+        - [방법2](https://github.com/daehyun99/Translate-app/wiki/Prompt-test2)
+        - [방법3](https://github.com/daehyun99/Translate-app/wiki/Prompt-test3)
 
     - UseCase 평가방법 및 계획 필요
 
