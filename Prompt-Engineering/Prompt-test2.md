@@ -6,11 +6,12 @@
 
 - OpenAI API 무료 토큰 확보 (조건 : 데이터 공유에 따른)
 ```
+# 2025.04.17 기준
 You're eligible for free daily usage on traffic shared with OpenAI through April 30, 2025.
 
-Up to 250 thousand tokens per day across gpt-4.5-preview, gpt-4.1, gpt-4o and o1
-Up to 2.5 million tokens per day across gpt-4.1-mini, gpt-4.1-nano, gpt-4o-mini, o1-mini and o3-mini
-Usage beyond these limits, as well as usage for other models, will be billed at standard rates. Some limitations apply. 
+Up to 250 thousand tokens per day across gpt-4.5-preview, gpt-4.1, gpt-4o, o1 and o3
+Up to 2.5 million tokens per day across gpt-4.1-mini, gpt-4.1-nano, gpt-4o-mini, o1-mini, o3-mini and o4-mini
+Usage beyond these limits, as well as usage for other models, will be billed at standard rates. Some limitations apply
 ```
 
 ## 번역 모델에 따른
