@@ -29,8 +29,12 @@ Usage beyond these limits, as well as usage for other models, will be billed at 
 ## 번역 모델 종류
 - DeepL
 - GPT-4o
+- GPT-4o-mini
 - GPT-4.1
 - GPT-4.1-mini
 - GPT-4.1-nano
 - gpt-4.5-preview
 - o1
+- o3
+- o3-mini
+- o4-mini
