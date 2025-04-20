@@ -12,3 +12,10 @@
 | data | JSON | DEFAULT NULL | 요청 또는 응답에 포함된 데이터 (JSON 형식) |
 
 ---
+
+
+# V1.0.0
+- system_logs (시스템 로그)
+- translation_logs (번역 서비스 이용 로그)
+- email_verifications (이메일 인증)
+- email_users (이메일 기반 사용자 계정 대체)
