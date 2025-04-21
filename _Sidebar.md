@@ -3,7 +3,7 @@
 
 # Project-Manage
 - [Proeject](https://github.com/daehyun99/Translate-app/wiki/Project)
-
+- [UseCase](https://github.com/daehyun99/Translate-app/wiki/UseCase)
 # Prompt Engineering
 - [Prompt](https://github.com/daehyun99/Translate-app/wiki/Prompt)
 - [Prompt-test2](https://github.com/daehyun99/Translate-app/wiki/Prompt-test2)
