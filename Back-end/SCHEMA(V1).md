@@ -1,4 +1,4 @@
-# V1.0.0
+# V1.0.0 (수정 중)
 ## system_logs (시스템 로그)
 
 | Column | Data Type | Constraints | Description |
