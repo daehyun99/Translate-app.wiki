@@ -22,7 +22,7 @@
 - [환경변수](https://github.com/daehyun99/Translate-app/wiki/ENV)
 - [에러 코드](https://github.com/daehyun99/Translate-app/wiki/error-codes)
 - [Pytest](https://github.com/daehyun99/Translate-app/wiki/PYTEST)
-- [DB 스키마](https://github.com/daehyun99/Translate-app/wiki/SCHEMA)
+- [SCHEMA(V1)](https://github.com/daehyun99/Translate-app/wiki/SCHEMA(V1))
 
 # 🗂️ 기타 문서
 - 회고
