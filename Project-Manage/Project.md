@@ -17,18 +17,15 @@
 - 일일 OpenAI API 무료 사용량 제한(토큰)에 따른, 번역할 수 있는 논문의 갯수(페이지 수) : `확인 필요`
 - 메일 일일 전송 한도 : 500회 ([Gmail 전송 한도](https://support.google.com/a/answer/166852?hl=ko))
 - ~~메일 계정 당 무료 번역 횟수 제한 : 1회~~
-- 기본으로 제공하는 번역 논문 리스트 작성 필요
+- ~~기본으로 제공하는 번역 논문 리스트 작성 필요~~
 
 # 설계
-- ![Home](https://raw.githubusercontent.com/wiki/daehyun99/Translate-app/images/Home.jpg)
-- ![Email](https://raw.githubusercontent.com/wiki/daehyun99/Translate-app/images/Email.jpg)
-- ![Translate](https://raw.githubusercontent.com/wiki/daehyun99/Translate-app/images/Translate.jpg)
-
-# 개발
-- 프론트엔드 : 바이브 코딩
-
-# 테스트 및 디버깅
-- None
+#### Home
+![Home](https://raw.githubusercontent.com/wiki/daehyun99/Translate-app/images/Home.jpg)
+#### Email
+![Email](https://raw.githubusercontent.com/wiki/daehyun99/Translate-app/images/Email.jpg)
+#### Translate
+![Translate](https://raw.githubusercontent.com/wiki/daehyun99/Translate-app/images/Translate.jpg)
 
 # 배포
 - Ngrock
