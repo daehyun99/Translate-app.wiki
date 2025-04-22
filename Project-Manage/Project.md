@@ -20,7 +20,9 @@
 - 기본으로 제공하는 번역 논문 리스트 작성 필요
 
 # 설계
-![v1](https://github.com/daehyun99/Using-AI-Tools-Front/blob/main/images/v1.PNG)
+- ![Home](https://raw.githubusercontent.com/wiki/daehyun99/Translate-app/images/Home.jpg)
+- ![Email](https://raw.githubusercontent.com/wiki/daehyun99/Translate-app/images/Email.jpg)
+- ![Translate](https://raw.githubusercontent.com/wiki/daehyun99/Translate-app/images/Translate.jpg)
 
 # 개발
 - 프론트엔드 : 바이브 코딩
