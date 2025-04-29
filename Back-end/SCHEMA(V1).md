@@ -1,27 +1,27 @@
-# V1.0.0 (수정 중)
+# V1.0.0
 ```mermaid
 erDiagram
     USERS {
         INT        id             "ID (AUTO_INCREMENT)"
+        TIMESTAMP  timestamp      "가입 일시"
         VARCHAR    uuid           PK "고유 ID"
         VARCHAR    email          "이메일"
         VARCHAR    password_hash  "비밀번호 해시"
         BOOLEAN    service_enabled "서비스 이용 가능 여부"
-        TIMESTAMP  created_at     "가입 일시"
     }
 
     SURVEY_SUBMISSIONS {
         INT       id            "ID (AUTO_INCREMENT)"
+        TIMESTAMP timestamp     "응시 시각"
         VARCHAR   uuid          FK "고유 ID"
-        DATETIME  submitted_at  "응시 시각"
         JSON      payload       "설문 데이터"
     }
 
     SERVICE_USAGE {
         INT       id               "ID (AUTO_INCREMENT)"
+        TIMESTAMP timestamp        "이용 시각"
         VARCHAR   uuid             FK "고유 ID"
         VARCHAR   correlation_id   "요청과 응답을 연계하기 위한 고유 식별자 (Indexed)"
-        DATETIME  used_at          "이용 시각"
     }
 
     SYSTEM_LOGS { 
