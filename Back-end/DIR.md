@@ -9,26 +9,25 @@ app
 │  ├─status.py
 │  ├─const.py
 │  ├─lifespan.py
-│  ├─logger.py
 │  ├─utils.py
 │  └─config.py
 ├─database
 │  ├─conn.py
+│  ├─crud.py
 │  └─schema.py
 ├─prompt
 │  ├─[프롬프트1]
 │  └─[프롬프트2]
 ├─routes
+│  ├─Auth.py
+│  ├─EmailManager.py
 │  ├─FileManager.py
-│  ├─VideoManager.py
-│  ├─TranslateManager.py
-│  └─PipeLine.py
+│  └─TranslateManager.py
 ├─services
-│  ├─videomanage.py
+│  ├─emailmanage.py
 │  ├─filemanage.py
 │  ├─translatemanage.py
-│  ├─promptmanage.py
-│  └─llm_models.py
+│  └─promptmanage.py
 ├─tests
 │  └─[테스트 코드 및 테스트용 파일]
 ├─tmp
@@ -38,12 +37,21 @@ app
 │  └─videos
 │     ├─[영상1]
 │     └─[영상2]
-├─docker-compose.yml
-├─Dockerfile
-├─init.sql
+├─
+├─
+├─
 │
 ├─main.py
 ├─models.py
 ├─requirements.txt
 └─README.md
+docker-compose.yml
+Dockerfile
+init.sql
+pytest.ini
+.env
+.gitignore
+.github
+└─workflows
+   └─test.yml
 ```

@@ -2,14 +2,13 @@
 - [FFmpeg 설치 필요](https://www.ffmpeg.org/download.html)
 ```sh
 # 가상환경 생성
-conda create -n AI-tools python=3.10
+conda create -n translate-app python=3.10
 
 # 가상환경 활성화
-conda activate AI-tools
+conda activate translate-app
 
 # 패키지 설치
-pip install -y python-dotenv uvicorn fastapi pdf2zh openai-whisper python-docx yt_dlp ffmpeg
-# (or) pip install -r requirements.txt
+pip install -r requirements.txt
 ```
 
 ## .env 생성 및 설정
@@ -32,12 +31,22 @@ DB_PW = ""
 DB_PORT = ""
 DB_NAME = ""
 
-MYSQL_ROOT_PW = ""
+# MYSQL_ROOT_PW = ""
 
-# E-mail
-Email_SENDER = "Using-AI-Tools"
+# cookie
+COOKIES = "" # youtube_cookie
+
+# SMTP 서버 설정
+SMTP_SERVER = "smtp.gmail.com"
+SMTP_PORT = 587
 Email_LOGIN_ID = ""
 Email_LOGIN_PW = ""
+
+Email_SENDER = "Using-AI-Tools"
+
+EMAIL_RECEIVER_TEST = ""
+
+SURVEY_FORM_URL = ""
 ```
 
 ### 실행

@@ -23,7 +23,9 @@
 - ~~[v0.4.0](https://github.com/daehyun99/Using-AI-Tools/milestone/6)~~
 - ~~[v0.5.0](https://github.com/daehyun99/Using-AI-Tools/milestone/8)~~
 - ~~[v0.6.0](https://github.com/daehyun99/Using-AI-Tools/milestone/10)~~
-- [v0.7.0](https://github.com/daehyun99/Using-AI-Tools/milestone/12)
+- ~~[v0.7.0](https://github.com/daehyun99/Using-AI-Tools/milestone/12)~~
+- ~~[v0.8.0](https://github.com/daehyun99/Using-AI-Tools/milestone/16)~~
+- [v0.9.0](https://github.com/daehyun99/Using-AI-Tools/milestone/17)
 - [v1.0.0](https://github.com/daehyun99/Using-AI-Tools/milestone/3)
 - [v1.0.1](https://github.com/daehyun99/Using-AI-Tools/milestone/5)
 - [v1.0.2](https://github.com/daehyun99/Using-AI-Tools/milestone/7)

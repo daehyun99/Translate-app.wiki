@@ -24,5 +24,8 @@
 - [Pytest](https://github.com/daehyun99/Translate-app/wiki/PYTEST)
 - [SCHEMA(V1)](https://github.com/daehyun99/Translate-app/wiki/SCHEMA(V1))
 
+# 📋 QA 테스트
+- None
+
 # 🗂️ 기타 문서
 - 회고

@@ -1,5 +1,5 @@
 ### Translate
-- 수행 기간 : 2025.04월 중
+- 수행 기간 : 2025.04 ~ 2025.05
 - [v1.0.0](https://github.com/daehyun99/Using-AI-Tools-Front/milestone/1)
 - MVP
 
@@ -16,7 +16,7 @@
 ## 기획
 - 일일 OpenAI API 무료 사용량 제한(토큰)에 따른, 번역할 수 있는 논문의 갯수(페이지 수) : `확인 필요`
 - 메일 일일 전송 한도 : 500회 ([Gmail 전송 한도](https://support.google.com/a/answer/166852?hl=ko))
-- ~~메일 계정 당 무료 번역 횟수 제한 : 1회~~
+- 메일 계정 당 무료 번역 횟수 제한 : 1회
 - ~~기본으로 제공하는 번역 논문 리스트 작성 필요~~
 
 # 설계
