@@ -6,51 +6,19 @@ graph TD;
     Persistence <--> Database["Database"];
 ```
 
-## Presentation Layer
+## 계층 간의 Request, Response 형태
 ### Request
-- ...
+- Success Request Body
 ```py
 {
+    "status": f"{StatusCode}",
+    "msg": "✅ SuccessRequest",
+    "error": None,
     "data": {
         "key1": "value1",
         "key2": "value2",
         ...
         "keyN": "valueN"
-    },
-    "metadata": {
-        "correlation_id": uuid.uuid4()
-    }
-}
-```
-
-### Response
-- Success Response Body
-```py
-{
-    None
-}
-```
-
-- Error Response Body
-```py
-{
-    None
-}
-```
-
-## Business Layer
-### Request
-- ...
-```py
-{
-    "data": {
-        "key1": "value1",
-        "key2": "value2",
-        ...
-        "keyN": "valueN"
-    },
-    "metadata": {
-        "correlation_id": correlation_id # Presentation Layer
     }
 }
 ```
@@ -71,6 +39,16 @@ graph TD;
 }
 ```
 
+- Fail Response Body
+```py
+{
+    "status": f"{StatusCode}",
+    "msg": "❎ FailResponse",
+    "error": None,
+    "data": None
+}
+```
+
 - Error Response Body
 ```py
 {
@@ -81,28 +59,5 @@ graph TD;
         "ex": ex
     },
     "data": None
-}
-```
-## Persistence Layer
-### Request
-- ...
-```py
-{
-    None
-}
-```
-
-### Response
-- Success Response Body
-```py
-{
-    None
-}
-```
-
-- Error Response Body
-```py
-{
-    None
 }
 ```
