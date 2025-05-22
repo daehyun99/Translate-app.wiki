@@ -43,7 +43,7 @@ graph TD;
 ```py
 {
     "status": f"{StatusCode}",
-    "msg": "❎ FailResponse",
+    "msg": "🛑 FailResponse",
     "error": None,
     "data": None
 }
@@ -53,7 +53,7 @@ graph TD;
 ```py
 {
     "status": f"{StatusCode}",
-    "msg": "🛑 ErrorResponse",
+    "msg": "❌ ErrorResponse",
     "error": {
         "code": f"{StatusCode}{Service}{DetailCode}",
         "ex": ex
