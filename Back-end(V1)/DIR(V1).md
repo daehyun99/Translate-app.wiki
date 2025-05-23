@@ -1,37 +1,56 @@
-- Presentation - Business(service, domain) - Persistence - Database
-- `api/` : Presentation
-- `service/` : Business(service)
-- `domain/` : Business(domain)
-- `infrastructure/` : Persistence, Database
+| 계층 | 디렉토리 위치 | 설명 |
+| ----- | ----- | ----- |
+| **None** | `app/core/`, `app/common/` | 공통 | 
+| **Presentation** | `app/api/` | FastAPI 라우터, 사용자 요청/응답 | 
+| **Business** (Service) | `app/service/` | 비즈니스 로직 |
+| **Business** (Domain) | `app/domain/` | 도메인 로직 |
+| **Persistence**, **Database** | `app/infrastructure/` | DB 연결, 세션 설정 |
+
 
 ## app 구조
 ```py
-app
+main.py
+app/
 ├─api/
-│  ├─routes/ # 엔드포인트
-│  │  └─v1/
-│  │     ├─auth.py
-│  │     └─translate.py
-│  └─deps.py # 의존성 주입
-├─service/
-├─domain/
-└─infrastructure/
+│ ├─routes/ # Presentation
+│ │ └─v1/
+│ │   ├─auth.py
+│ │   └─translate.py
+│ └─deps.py # 의존성 주입
+├─service/ # Business
+├─domain/ # Business
+├─infrastructure/ # Persistence, Database
+│ ├─db/
+│ ├─crud/
+│ ├─logging/
+├─core/
+│ ├─config.py
+│ ├─lifespan.py
+│ ├─request.py
+│ ├─response.py
+│ ├─status.py
+│ └─exceptions.py
+├─common/ # 유틸성 함수
+│ ├─const.py
+│ ├─masking.py # 마스킹 관련
+│ ├─generator.py # 
+│ ├─validator.py # 
+├─tests
+│ └─[테스트 코드 및 테스트용 파일]
+└─tmp
+  ├─docs
+  │ └─[문서]
+  └─videos
+    └─[영상]
+
+
+core - config, const, security
+   logging - request, response
+   exception
 
 
 
 
-
-
-
-
-│  ├─request.py
-│  └─response.py
-├─common
-│  ├─status.py
-│  ├─const.py
-│  ├─lifespan.py
-│  ├─utils.py
-│  └─config.py
 ├─database
 │  ├─conn.py
 │  ├─crud.py
@@ -50,7 +69,7 @@ app
 │  ├─translatemanage.py
 │  └─promptmanage.py
 ├─tests
-│  └─[테스트 코드 및 테스트용 파일]
+
 ├─tmp
 │  ├─docs
 │  │  ├─[문서1]

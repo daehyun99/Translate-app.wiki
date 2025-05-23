@@ -16,9 +16,9 @@
 
 # 🛠️ Backend
 - [Back-end](https://github.com/daehyun99/Translate-app/wiki/Back-end)
-- [API](https://github.com/daehyun99/Translate-app/wiki/API)
+- [API(V1)](https://github.com/daehyun99/Translate-app/wiki/API(V1))
 - [CI/CD](https://github.com/daehyun99/Translate-app/wiki/CICD)
-- [Directory 구조](https://github.com/daehyun99/Translate-app/wiki/DIR)
+- [DIR(V1)](https://github.com/daehyun99/Translate-app/wiki/DIR(V1))
 - [환경변수](https://github.com/daehyun99/Translate-app/wiki/ENV)
 - [에러 코드](https://github.com/daehyun99/Translate-app/wiki/error-codes)
 - [Pytest](https://github.com/daehyun99/Translate-app/wiki/PYTEST)
