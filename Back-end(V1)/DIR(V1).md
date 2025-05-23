@@ -22,7 +22,7 @@ app/
 ├─domain/ # Business
 ├─infrastructure/ # Persistence, Database
 │ ├─db/
-│ │ ├─conn.py
+│ │ ├─conn.py # session.py
 │ │ ├─crud.py
 │ │ ├─schema.py
 │ └─logging.py
