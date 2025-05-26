@@ -19,7 +19,10 @@ app/
 │ │   └─translate.py
 │ └─deps.py # 의존성 주입
 ├─service/ # Business
+│ ├─file.py
+│ └─email.py
 ├─domain/ # Business
+│ └─translate.py
 ├─infrastructure/ # Persistence, Database
 │ ├─db/
 │ │ ├─conn.py # session.py
@@ -29,17 +32,20 @@ app/
 ├─core/
 │ ├─config.py
 │ ├─lifespan.py
+│ ├─middlewares.py
+│ ├─security.py
 │ ├─request.py
 │ ├─response.py
 │ ├─status.py
-│ ├─exceptions.py
-│ └─prompts/
-│   └─[시스템 프롬프트]
+│ └─exceptions.py
 ├─common/ # 유틸성 함수
 │ ├─const.py
 │ ├─masking.py
 │ ├─generator.py 
-│ ├─validator.py 
+│ ├─validator.py
+│ ├─prompt.py 
+│ └─prompts/
+│   └─[시스템 프롬프트]
 └─tmp/
   ├─docs/
   │ └─[문서]
@@ -49,113 +55,15 @@ tests/
 └─[테스트 코드 및 테스트용 파일]
 main.py
 models.py
-
-
-core - config, const, security
-   logging - request, response
-   exception
-
-
-
-
-├─database
-│  ├─conn.py
-│  ├─crud.py
-│  └─schema.py
-├─prompt
-│  ├─[프롬프트1]
-│  └─[프롬프트2]
-├─routes
-
-│  ├─EmailManager.py
-│  ├─FileManager.py
-
-├─services
-│  ├─emailmanage.py
-│  ├─filemanage.py
-│  ├─translatemanage.py
-│  └─promptmanage.py
-├─tests
-
-├─tmp
-│  ├─docs
-│  │  ├─[문서1]
-│  │  └─[문서2]
-│  └─videos
-│     ├─[영상1]
-│     └─[영상2]
-├─
-├─
-├─
-│
-├─main.py
-├─models.py
-├─requirements.txt
-└─README.md
+requirements.txt
+README.md
 docker-compose.yml
 Dockerfile
 init.sql
 pytest.ini
 .env
 .gitignore
-.github
-└─workflows
-   └─test.yml
-```
-
-```
-app
-├─api
-│  ├─exceptions.py
-│  ├─request.py
-│  └─response.py
-├─common
-│  ├─status.py
-│  ├─const.py
-│  ├─lifespan.py
-│  ├─utils.py
-│  └─config.py
-├─database
-│  ├─conn.py
-│  ├─crud.py
-│  └─schema.py
-├─prompt
-│  ├─[프롬프트1]
-│  └─[프롬프트2]
-├─routes
-│  ├─Auth.py
-│  ├─EmailManager.py
-│  ├─FileManager.py
-│  └─TranslateManager.py
-├─services
-│  ├─emailmanage.py
-│  ├─filemanage.py
-│  ├─translatemanage.py
-│  └─promptmanage.py
-├─tests
-│  └─[테스트 코드 및 테스트용 파일]
-├─tmp
-│  ├─docs
-│  │  ├─[문서1]
-│  │  └─[문서2]
-│  └─videos
-│     ├─[영상1]
-│     └─[영상2]
-├─
-├─
-├─
-│
-├─main.py
-├─models.py
-├─requirements.txt
-└─README.md
-docker-compose.yml
-Dockerfile
-init.sql
-pytest.ini
-.env
-.gitignore
-.github
-└─workflows
+.github/
+└─workflows/
    └─test.yml
 ```
