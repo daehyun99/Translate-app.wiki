@@ -13,7 +13,7 @@ None
 ## Application - Persistence
 ```mermaid
 graph TD;
-    Application["Application"] <--> |"DTO"| Business["Business"];
+    Application["Application"] <--> |"DTO"| Persistence["Persistence"];
 ```
 - DTO
 ```
