@@ -55,7 +55,7 @@ graph TD;
     "msg": "❌ ErrorResponse",
     "error": {
         "code": f"{StatusCode}{Service}{DetailCode}",
-        "ex": ex
+        "ex": f"{ex}"
     },
     "data": None
 }

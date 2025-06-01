@@ -13,12 +13,23 @@ graph TD;
     Front["Front-End"] <--> |"API(V1)"| Back-End["Back-End"]
 ```
 ### 계층 간 역할
-- Presentation :
+- Presentation : 
+    - `FastAPI 라우터` : Front-End ↔️ Back-End
+    - `입력 검증`
+    - `에러 처리`
+    - `의존성 주입`
+    - `DTO` : Presentation ↔️ Application
 - Application (Service) : 
+    - `UseCase 수준의 서비스 로직`
+    - `DTO` : Application ↔️ Persistence 
 - Business (Domain) : 
-- Persistence : 
-- Database : 
-> [관련 issues](https://github.com/daehyun99/Using-AI-Tools-Back/issues/65)
+    - `도메인 로직`
+    - `VO`
+- Persistence, Database : 
+    - `Database 접근`
+    - `CRUD`
+    - `DAO`
+    
 ### API(V1)
 - Front-end와 Back-end 연결 정보 문서
 
