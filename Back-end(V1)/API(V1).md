@@ -2,6 +2,8 @@
 graph TD;
     Front["Front-End"] <--> |"API(V1)"| Back-End["Back-End"]
 ```
+- Front-End와 Back-End 연결 정보 문서
+- Request, Response 구조 및 형태 정의
 
 ## Request, Response 구조 및 형태
 ### Request

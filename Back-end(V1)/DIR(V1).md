@@ -1,3 +1,5 @@
+- Layered Architecture를 따르는 디렉토리 파일 구조 문서
+
 | 계층 | 디렉토리 위치 | 설명 |
 | ----- | ----- | ----- |
 | **Presentation** | `app/api/` | FastAPI 라우터, 사용자 요청/응답 | 

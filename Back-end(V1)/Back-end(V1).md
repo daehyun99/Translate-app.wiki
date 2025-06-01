@@ -12,14 +12,20 @@ graph TD;
 
     Front["Front-End"] <--> |"API(V1)"| Back-End["Back-End"]
 ```
-
-## API(V1)
+### 계층 간 역할
+- Presentation :
+- Application (Service) : 
+- Business (Domain) : 
+- Persistence : 
+- Database : 
+> [관련 issues](https://github.com/daehyun99/Using-AI-Tools-Back/issues/65)
+### API(V1)
 - Front-end와 Back-end 연결 정보 문서
 
-## DIR(V1)
+### DIR(V1)
 - 디렉토리 파일 정보 문서
 
-## DTO(V1)
+### DTO(V1)
 - 계층 간 연결 정보 문서
 
 ---
