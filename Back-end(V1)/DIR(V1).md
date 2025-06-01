@@ -1,7 +1,7 @@
 | 계층 | 디렉토리 위치 | 설명 |
 | ----- | ----- | ----- |
 | **Presentation** | `app/api/` | FastAPI 라우터, 사용자 요청/응답 | 
-| **Business** (Service) | `app/service/` | 비즈니스 로직 |
+| **Application** (Service) | `app/service/` | 비즈니스 로직 |
 | **Business** (Domain) | `app/domain/` | 도메인 로직 |
 | **Persistence**, **Database** | `app/infrastructure/` | DB 연결, 세션 설정 |
 | - | `app/core/`, `app/common/` | 공통 |
@@ -18,7 +18,7 @@ app/
 │ │   ├─auth.py
 │ │   └─translate.py
 │ └─deps.py # 의존성 주입
-├─service/ # Business
+├─service/ # Application
 │ ├─file.py
 │ └─email.py
 ├─domain/ # Business

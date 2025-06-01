@@ -1,18 +1,9 @@
-- Presentation - Business(service, domain) - Persistence - Database
-- `api/`
-- `service/`
-- `domain/`
-- `infrastructure/`
-
-## Layered Architechure
 ```mermaid
 graph TD;
-    Manager["Presentation (Manager.py)"] <--> manage["Business (manage.py)"]; 
-    manage <--> Persistence["Persistence"]; 
-    Persistence <--> Database["Database"];
+    Front["Front-End"] <--> |"API(V1)"| Back-End["Back-End"]
 ```
 
-## 계층 간의 Request, Response 형태
+## Request, Response 구조 및 형태
 ### Request
 - Success Request Body
 ```py
