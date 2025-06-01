@@ -21,15 +21,18 @@ app/
 │ │   └─translate.py
 │ └─deps.py # 의존성 주입
 ├─service/ # Application
+│ ├─UserService.py
 │ ├─file.py
 │ └─email.py
 ├─domain/ # Business
+│ ├─User.py
 │ └─translate.py
 ├─infrastructure/ # Persistence, Database
 │ ├─db/
 │ │ ├─conn.py # session.py
 │ │ ├─crud.py
 │ │ ├─schema.py
+│ ├─UserRepository.py
 │ └─logging.py
 ├─core/
 │ ├─config.py
