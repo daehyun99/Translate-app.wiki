@@ -1,5 +1,33 @@
 (수정 중) [관련 이슈](https://github.com/daehyun99/Using-AI-Tools-Back/issues/67)
 ---
+## 객체 목록
+### User
+- 책임 : 사용자 정보(최상위 객체)
+	### Auth
+	- 책임 : 사용자 인증 로직
+	### Register
+	- 책임 : 신규 사용자 등록
+### Paper
+- 책임 : 번역 (최상위 객체)
+	### File
+	- 책임 : 파일(.pdf, .docx) 관리 
+	### Translate
+	- 책임 : 파일 번역 로직
+### Email
+- 책임 : 이메일 (최상위 객체)
+	### Forms
+	- 책임 : 이메일 전송 폼 관리
+	### Smtp
+	- 책임 : 이메일 실제 전송 로직
+### Logger
+- 책임 : 로그 기록 (최상위 객체)
+	### ErrorCode
+	- 책임 : 에러 코드 정보 관리
+	### Logging
+	- 책임 : 로깅 로직
+
+
+---
 
 ## User
 - 책임 : 사용자 정보(최상위 객체)
