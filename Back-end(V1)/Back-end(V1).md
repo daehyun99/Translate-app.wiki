@@ -39,6 +39,12 @@ graph TD;
 ### DTO(V1)
 - 계층 간 연결 정보 문서
 
+### OBJECT(V1)
+- 객체 목록 문서
+
+### INSTANCE(V1)
+- 객체로 생성된 인스턴스 목록 문서
+
 ---
 
 # Milesthone

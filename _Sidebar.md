@@ -24,6 +24,7 @@
 - [에러 코드](https://github.com/daehyun99/Translate-app/wiki/error-codes)
 - [Pytest](https://github.com/daehyun99/Translate-app/wiki/PYTEST)
 - [SCHEMA(V1)](https://github.com/daehyun99/Translate-app/wiki/SCHEMA(V1))
+- [Object(V1)](https://github.com/daehyun99/Translate-app/wiki/Object(V1)) (수정 중)
 
 # 📋 QA 테스트
 - None
