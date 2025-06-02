@@ -48,6 +48,8 @@ app/
 │ ├─masking.py
 │ ├─generator.py 
 │ ├─validator.py
+│ ├─smtp.py
+│ ├─attachment.py
 │ ├─prompt.py 
 │ └─prompts/
 │   └─[시스템 프롬프트]
