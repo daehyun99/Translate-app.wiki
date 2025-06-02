@@ -33,20 +33,28 @@
 - 책임 : 사용자 정보(최상위 객체)
     | 객체 | 계층 | 책임 | 속성 | 메서드 |
     | --- | --- | --- | --- | --- |
-    | User | Domain | `도메인 로직` | `id`, `pw`, `email`, `service_enabled` | `register()`, `auth()` |
-    | UserService| Application | `사용자 등록` | `User`, `UserRepository`, `EmailService`, `AuthService`, `validator`, `generator` | `register_user()` |
-    | UserRepository | Persistence | `Database 접근`, `CRUD`, `DAO` | --- | `create_user(user)`, `read_user_by_email(user)`, `read_user_by_uuid(user)`, `update_user(user)` |
-    | validator | `None(common/)` | `사용자 이메일 검증` | --- | `is_valid_email()` |
-    | generator | `None(common/)` | `사용자 ID, PW 발급` | --- | `generate_id()`, `generate_pw()` |
+    | User | Domain | `도메인 로직` | `id`, `pw`, `email`, `service_enabled` | --- |
+    | UserService| Application | `사용자 등록` | `User`, `UserRepository`, `EmailService`, `AuthService` | `register(email)`, `auth(uuid, pw)`, `service()` |
+    | UserRepository | Persistence | `Database 접근`, `CRUD`, `DAO` | `User` | `create()`, `read()`, `update()`, `delete()` |
 
 	## Auth
-	- 책임 : 사용자 인증 로직
+	- 책임 : 사용자 인증 로직 (User 하위 객체)
         | 객체 | 계층 | 책임 | 속성 | 메서드 |
         | --- | --- | --- | --- | --- |
-        | Auth | Domain | `도메인 로직` | --- | --- |
-        | AuthService | Application | `사용자 인증 로직` | --- | `auth_user()` |
+        | Auth | Domain | `도메인 로직` | `uuid`, `pw` | --- |
+        | AuthService | Application | `사용자 인증 로직` | `Auth`, `AuthRepository` | `auth_user(uuid, pw)` |
+        | AuthRepository | Persistence | `Database 접근`, `CRUD`, `DAO` | `Auth` | `read_user(uuid)` |
+
 	## Register
-	- 책임 : 신규 사용자 등록
+	- 책임 : 신규 사용자 등록 (User 하위 객체)
+        | 객체 | 계층 | 책임 | 속성 | 메서드 |
+        | --- | --- | --- | --- | --- |
+        | Register | Domain | `도메인 로직` | `email` | --- |        
+        | RegisterService | Application | `사용자 등록 로직` | `Register`, `RegisterRepository`, `Validator`, `Generator` | `register_user()` |
+        | RegisterRepository | Persistence | `Database 접근`, `CRUD`, `DAO` | `Register` | `create_user()`, `read_user(email)`, `update_user()`, `delete_user()` |
+        | Validator | `None(common/)` | `사용자 이메일 검증` | `Register` | `is_valid_email()`, `is_unique_email()` |
+        | Generator | `None(common/)` | `사용자 ID, PW 발급` | `Register` | `generate_id()`, `generate_pw()` |
+
 
 ---
 
@@ -54,39 +62,47 @@
 - 책임 : 번역 (최상위 객체)
     | 객체 | 계층 | 책임 | 속성 | 메서드 |
     | --- | --- | --- | --- | --- |
-    | Paper | Domain | `도메인 로직` | `engine` | `translate()` |
-    | TranslateService | Application | `번역 서비스 로직`, `번역본 이메일 전송`, `파일 관리` | `Paper`, `TranslateRepository`, `FileService`, `EmailService`, `prompt` | `translate_paper()` |
-    | TranslateRepository | Persistence | `Database 접근`, `CRUD`, `DAO` | --- | `create_service_usage()` |
-    | prompt | `None(common/)` | `번역 프롬프트 로드` | --- | `load_prompt_path()` |
+    | Paper | Domain | `도메인 로직` | --- | --- |
+    | PaperService | Application | `번역 서비스 로직`, `번역본 이메일 전송`, `파일 관리` | `Paper`, `PaperRepository`, `FileService`, `TranslateService` | `translate()` |
+    | PaperRepository | Persistence | `Database 접근`, `CRUD`, `DAO` | --- | --- |
 
 	## File
-	- 책임 : 파일(.pdf, .docx) 관리 
+	- 책임 : 파일(.pdf, .docx) 관리 (Paper 하위 객체)
         | 객체 | 계층 | 책임 | 속성 | 메서드 |
         | --- | --- | --- | --- | --- |
         | File | Domain | `도메인 로직` | `title(name)`, `path` | --- |
-        | FileService | Application | `파일 관리 로직` | --- | `upload_file()`, `delete_file()` |
+        | FileService | Application | `파일 관리 로직` | `File` | `upload_file()`, `delete_file()` |
 	## Translate
-	- 책임 : 파일 번역 로직
+	- 책임 : 파일 번역 로직 (Paper 하위 객체)
+        | 객체 | 계층 | 책임 | 속성 | 메서드 |
+        | --- | --- | --- | --- | --- |
+        | Translate | Domain | `도메인 로직` | `engine`, `prompt_version` | --- |
+        | TranslateService | Application | `번역 로직` | `Translate`, `TranslateRepository`, `Prompt` | `translate_paper()` |
+        | TranslateRepository | Persistence | `Database 접근`, `CRUD`, `DAO` | `Translate` | `create_service_usage()` |
+        | Prompt | `None(common/)` | `번역 프롬프트 로드` | `Translate` | `load_prompt_path()` |
 ---
 ## Email
 - 책임 : 이메일 (최상위 객체)
     | 객체 | 계층 | 책임 | 속성 | 메서드 |
     | --- | --- | --- | --- | --- |
     | Email | Domain | `도메인 로직` | `subject`, `body`, `attachment` | --- |
-    | EmailService | Application | `이메일 전송 로직` | `Email`, `EmailRepository`, `FileService`, `smtp`, `attachment` | `send_email()` |
+    | EmailService | Application | `이메일 전송 로직` | `Email`, `EmailRepository`, `FormService`, `SmtpService` | `send_email()` |
     | EmailRepository | Persistence | `Database 접근`, `CRUD` | --- | --- |
-    | smtp | `None(common/)`| `SMTP 서버` | `sender`, `receiver`, `smtp_server`, `smtp_port`, `login_id`, `login_pw`, `survey_form_url` | `starttls()`, `login()`, `send_message()` |
-    | attachment | `None(common/)` | `첨부 파일` | --- | `attach()` |
+
 	## Forms
-	- 책임 : 이메일 전송 폼 관리
+	- 책임 : 이메일 전송 폼 관리 (Email 하위 객체)
+        | 객체 | 계층 | 책임 | 속성 | 메서드 |
+        | --- | --- | --- | --- | --- |
+        | Form | Domain | `메일 템플릿 양식` | `subject`, `body`, `attachment`, `survey_form_url` | --- |
+        | FormService | Application | --- | `Form` | --- |
 	## Smtp
-	- 책임 : 이메일 실제 전송 로직
+	- 책임 : 이메일 실제 전송 로직 (Email 하위 객체)
         | 객체 | 계층 | 책임 | 속성 | 메서드 |
         | --- | --- | --- | --- | --- |
         | Smtp | Domain | `도메인 로직` | `sender(host)`, `receiver`, `smtp_server`, `smtp_port`, `login_id`, `login_pw` | --- |
-        | SmtpService | Application | `SMTP` | `Smtp`, `SmtpRepository` | --- |
+        | SmtpService | Application | `SMTP` | `Smtp`, `SmtpRepository`, `Attachment` | --- |
         | SmtpRepository | Persistence | `Database 접근`, `CRUD` | --- | --- |
-        | form | `None(common/)` | `메일 템플릿 양식` | `subject`, `body`, `attachment`, `survey_form_url` | --- |
+        | Attachment | `None(common/)` | `첨부 파일` | --- | --- |
 
 ---
 ## Logger
@@ -97,12 +113,14 @@
     | LoggerService | Application | `로깅 로직` | `Logger`, `LoggerRepository`, `ErrorCodeService` | `logging()` |
     | LoggerRepository | Persistence | `Database 접근`, `CRUD` | --- | `request()`, `response()`, `fail()`, `error()` |
 	## ErrorCode
-	- 책임 : 에러 코드 정보 관리
+	- 책임 : 에러 코드 정보 관리 (Logger 하위 객체)
         | 객체 | 계층 | 책임 | 속성 | 메서드 |
         | --- | --- | --- | --- | --- |
         | ErrorCode | Domain | `도메인 로직` | `StatusCode`, `Service`, `DetailCode` | --- |
         | ErrorCodeService | Application | --- | --- | --- |
-	## Logging
+	## Logging (Logger 하위 객체)
 	- 책임 : 로깅 로직
-
-
+        | 객체 | 계층 | 책임 | 속성 | 메서드 |
+        | --- | --- | --- | --- | --- |
+        | Logging | Domain | `도메인 로직` | --- | --- |
+        | LoggingService | Application | --- | --- | `logging_request()`, `logging_response()` |
