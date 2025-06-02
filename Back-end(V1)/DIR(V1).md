@@ -22,18 +22,43 @@ app/
 │ └─deps.py # 의존성 주입
 ├─service/ # Application
 │ ├─UserService.py
-│ ├─file.py
-│ └─email.py
+│ ├─AuthService.py
+│ ├─RegisterService.py
+│ ├─PaperService.py
+│ ├─FileService.py
+│ ├─TranslateService.py
+│ ├─EmailService.py
+│ ├─FormService.py
+│ ├─SmtpService.py
+│ ├─LoggerService.py
+│ ├─ErrorCodeService.py
+│ └─LoggingService.py
 ├─domain/ # Business
 │ ├─User.py
-│ └─translate.py
+│ ├─Auth.py
+│ ├─Register.py
+│ ├─Paper.py
+│ ├─File.py
+│ ├─Translate.py
+│ ├─Email.py
+│ ├─Form.py
+│ ├─Smtp.py
+│ ├─Logger.py
+│ ├─ErrorCode.py
+│ └─Logging.py
 ├─infrastructure/ # Persistence, Database
 │ ├─db/
 │ │ ├─conn.py # session.py
 │ │ ├─crud.py
 │ │ ├─schema.py
 │ ├─UserRepository.py
-│ └─logging.py
+│ ├─AuthRepository.py
+│ ├─RegisterRepository.py
+│ ├─PaperRepository.py
+│ ├─TranslateRepository.py
+│ ├─EmailRepository.py
+│ ├─SmtpRepository.py
+│ └─LoggerRepository.py
 ├─core/
 │ ├─config.py
 │ ├─lifespan.py
@@ -45,13 +70,12 @@ app/
 │ └─exceptions.py
 ├─common/ # 유틸성 함수
 │ ├─const.py
-│ ├─masking.py
-│ ├─generator.py 
-│ ├─validator.py
-│ ├─smtp.py
-│ ├─attachment.py
-│ ├─prompt.py 
-│ └─prompts/
+│ ├─Masking.py
+│ ├─Generator.py 
+│ ├─Validator.py
+│ ├─Attachment.py
+│ ├─Prompt.py 
+│ └─Prompts/
 │   └─[시스템 프롬프트]
 └─tmp/
   ├─docs/
