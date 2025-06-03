@@ -1,39 +1,5 @@
 (수정 중) [관련 이슈](https://github.com/daehyun99/Using-AI-Tools-Back/issues/67)
 ---
-- templete
-```mermaid
-graph TD;
-    subgraph Object
-        A["최상위 객체"] --> B["하위 객체(정보)"]; 
-        A["최상위 객체"] --> C["하위 객체(로직)"];
-        A["최상위 객체"] --> D["관련 객체('common/')"]; 
-     end  
-```
-
-- User
-```mermaid
-graph TD;
-    subgraph ObjectA["최상위 객체"]
-        A1["UserService"] --> B1["UserRepository"]; 
-        A1["UserService"] --> C1["User"];
-     end
-
-    subgraph ObjectB["하위 객체1"]
-        A2["AuthService"] --> B2["AuthRepository"]; 
-        A2["AuthService"] --> C2["Auth"];
-     end  
-
-    subgraph ObjectC["하위 객체2"]
-        A3["RegisterService"] --> B3["RegisterRepository"]; 
-        A3["RegisterService"] --> C3["Register"];
-        A3["RegisterService"] --> D3["Validator('common/')"]; 
-        A3["RegisterService"] --> E3["Generator('common/')"]; 
-        A3["RegisterService"] --> F3["Security('common/')"]; 
-     end
-
-     ObjectA["최상위 객체"] --> ObjectB["하위 객체1"]
-     ObjectA["최상위 객체"] --> ObjectC["하위 객체1"]
-```
 ## 객체 목록
 ### User
 - 책임 : 사용자 정보(최상위 객체)
