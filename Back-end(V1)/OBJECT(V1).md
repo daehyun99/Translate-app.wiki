@@ -21,8 +21,8 @@
 	- 책임 : 이메일 실제 전송 로직
 ### Logger
 - 책임 : 로그 기록 (최상위 객체)
-	### ErrorCode
-	- 책임 : 에러 코드 정보 관리
+	### Status
+	- 책임 : 상태 정보 관리
 	### Logging
 	- 책임 : 로깅 로직
 
@@ -34,7 +34,7 @@
     | 객체 | 계층 | 책임 | 속성 | 메서드 |
     | --- | --- | --- | --- | --- |
     | User | Domain | `도메인 로직` | `id`, `pw`, `email`, `service_enabled` | --- |
-    | UserService| Application | `사용자 등록` | `User`, `UserRepository`, `EmailService`, `AuthService` | `register(email)`, `auth(uuid, pw)`, `service()` |
+    | UserService| Application | `사용자 등록` | `User`, `UserRepository`, `RegisterService`, `AuthService` | `register(email)`, `auth(uuid, pw)`, `service()` |
     | UserRepository | Persistence | `Database 접근`, `CRUD`, `DAO` | `User` | `create()`, `read()`, `update()`, `delete()` |
 
 	## Auth
@@ -54,6 +54,7 @@
         | RegisterRepository | Persistence | `Database 접근`, `CRUD`, `DAO` | `Register` | `create_user()`, `read_user(email)`, `update_user()`, `delete_user()` |
         | Validator | `None(common/)` | `사용자 이메일 검증` | `Register` | `is_valid_email()`, `is_unique_email()` |
         | Generator | `None(common/)` | `사용자 ID, PW 발급` | `Register` | `generate_id()`, `generate_pw()` |
+        | Security | `None(core/)` | `pw 해쉬처리` | --- | `hashed()` |
 
 
 ---
@@ -89,7 +90,7 @@
     | EmailService | Application | `이메일 전송 로직` | `Email`, `EmailRepository`, `FormService`, `SmtpService` | `send_email()` |
     | EmailRepository | Persistence | `Database 접근`, `CRUD` | --- | --- |
 
-	## Forms
+	## Form
 	- 책임 : 이메일 전송 폼 관리 (Email 하위 객체)
         | 객체 | 계층 | 책임 | 속성 | 메서드 |
         | --- | --- | --- | --- | --- |
@@ -110,17 +111,21 @@
     | 객체 | 계층 | 책임 | 속성 | 메서드 |
     | --- | --- | --- | --- | --- |
     | Logger | Domain | `도메인 로직` | `layer`, `log_type`, `status`, `msg`, `error`, `data` | --- |
-    | LoggerService | Application | `로깅 로직` | `Logger`, `LoggerRepository`, `ErrorCodeService` | `logging()` |
+    | LoggerService | Application | `로깅 로직` | `Logger`, `LoggerRepository`, `StatusService` , `LoggingService`| `logging()` |
     | LoggerRepository | Persistence | `Database 접근`, `CRUD` | --- | `request()`, `response()`, `fail()`, `error()` |
-	## ErrorCode
-	- 책임 : 에러 코드 정보 관리 (Logger 하위 객체)
+	## Status
+	- 책임 : 상태 정보 관리 (Logger 하위 객체)
         | 객체 | 계층 | 책임 | 속성 | 메서드 |
         | --- | --- | --- | --- | --- |
-        | ErrorCode | Domain | `도메인 로직` | `StatusCode`, `Service`, `DetailCode` | --- |
-        | ErrorCodeService | Application | --- | --- | --- |
-	## Logging (Logger 하위 객체)
-	- 책임 : 로깅 로직
+        | Status | Domain | `도메인 로직` | `StatusCode, `Service`, `DetailCode` | --- |
+        | StatusService | Application | `Status`, `Request`, `Response`, `Exception` | --- | --- |
+        | Request | `None(core/)` | `Status` | --- | --- |
+        | Response | `None(core/)` | `Status` | --- | --- |
+        | Exception | `None(core/)` | `Status` | --- | --- |
+	## Logging 
+	- 책임 : 로깅 로직 (Logger 하위 객체)
         | 객체 | 계층 | 책임 | 속성 | 메서드 |
         | --- | --- | --- | --- | --- |
         | Logging | Domain | `도메인 로직` | --- | --- |
         | LoggingService | Application | --- | --- | `logging_request()`, `logging_response()` |
+        | Masking | `None(common/)` | `로그 마스킹 처리` | --- | `masking()` |

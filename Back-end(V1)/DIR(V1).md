@@ -31,7 +31,7 @@ app/
 │ ├─FormService.py
 │ ├─SmtpService.py
 │ ├─LoggerService.py
-│ ├─ErrorCodeService.py
+│ ├─StatusService.py
 │ └─LoggingService.py
 ├─domain/ # Business
 │ ├─User.py
@@ -44,13 +44,13 @@ app/
 │ ├─Form.py
 │ ├─Smtp.py
 │ ├─Logger.py
-│ ├─ErrorCode.py
+│ ├─Status.py
 │ └─Logging.py
 ├─infrastructure/ # Persistence, Database
 │ ├─db/
 │ │ ├─conn.py # session.py
 │ │ ├─crud.py
-│ │ ├─schema.py
+│ │ └─schema.py
 │ ├─UserRepository.py
 │ ├─AuthRepository.py
 │ ├─RegisterRepository.py
@@ -63,11 +63,10 @@ app/
 │ ├─config.py
 │ ├─lifespan.py
 │ ├─middlewares.py
-│ ├─security.py
-│ ├─request.py
-│ ├─response.py
-│ ├─status.py
-│ └─exceptions.py
+│ ├─Security.py
+│ ├─Request.py
+│ ├─Response.py
+│ └─Exceptions.py
 ├─common/ # 유틸성 함수
 │ ├─const.py
 │ ├─Masking.py
