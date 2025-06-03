@@ -95,13 +95,13 @@
         | 객체 | 계층 | 책임 | 속성 | 메서드 |
         | --- | --- | --- | --- | --- |
         | Form | Domain | `메일 템플릿 양식` | `subject`, `body`, `attachment`, `survey_form_url` | --- |
-        | FormService | Application | --- | `Form` | --- |
+        | FormService | Application | --- | `Form` | `create_id_pw_form()`, `create_translate_form()` |
 	## Smtp
 	- 책임 : 이메일 실제 전송 로직 (Email 하위 객체)
         | 객체 | 계층 | 책임 | 속성 | 메서드 |
         | --- | --- | --- | --- | --- |
         | Smtp | Domain | `도메인 로직` | `sender(host)`, `receiver`, `smtp_server`, `smtp_port`, `login_id`, `login_pw` | --- |
-        | SmtpService | Application | `SMTP` | `Smtp`, `SmtpRepository`, `Attachment` | --- |
+        | SmtpService | Application | `SMTP` | `Smtp`, `SmtpRepository`, `Attachment` | `setting_smtp()` |
         | SmtpRepository | Persistence | `Database 접근`, `CRUD` | --- | --- |
         | Attachment | `None(common/)` | `첨부 파일` | --- | --- |
 
@@ -118,7 +118,7 @@
         | 객체 | 계층 | 책임 | 속성 | 메서드 |
         | --- | --- | --- | --- | --- |
         | Status | Domain | `도메인 로직` | `StatusCode`, `Service`, `DetailCode` | --- |
-        | StatusService | Application | --- | `Status`, `Request`, `Response`, `Exception` | --- |
+        | StatusService | Application | --- | `Status`, `Request`, `Response`, `Exception` | `create_status()` |
         | Request | `None(core/)` | --- | `Status` | --- |
         | Response | `None(core/)` | --- | `Status` | --- |
         | Exception | `None(core/)` | --- | `Status` | --- |
