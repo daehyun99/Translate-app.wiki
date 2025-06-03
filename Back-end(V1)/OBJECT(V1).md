@@ -26,9 +26,19 @@
 ### Record
 - 책임 : 로그 기록 로직
 
+---
+## User
+- 책임 : 사용자 정보
+    | 객체 | 계층 | 책임 | 속성 | 메서드 |
+    | --- | --- | --- | --- | --- |
+    | User | Domain | `도메인 로직` | `id: str`, `pw: str`, `email: str`, `service_enabled: bool` | `is_service_enabled()` |
+    | UserService| Application | `회원가입 비즈니스 로직` | `UserRepository`, `RegisterService`, `AuthService`, `EmailService` | `sign_up()` |
+    | UserRepository | Persistence | `User 관련 DAO` | `user: User` | `create_user()`, `read_user()`, `update_user(user: User)`, `delete_user()` |
+
 
 ---
 
+# ❌
 ## User
 - 책임 : 사용자 정보(최상위 객체)
     | 객체 | 계층 | 책임 | 속성 | 메서드 |
