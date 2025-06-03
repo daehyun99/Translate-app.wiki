@@ -32,7 +32,7 @@ app/
 │ ├─SmtpService.py
 │ ├─LoggerService.py
 │ ├─StatusService.py
-│ └─LoggingService.py
+│ └─RecordService.py
 ├─domain/ # Business
 │ ├─User.py
 │ ├─Auth.py
@@ -45,7 +45,7 @@ app/
 │ ├─Smtp.py
 │ ├─Logger.py
 │ ├─Status.py
-│ └─Logging.py
+│ └─Record.py
 ├─infrastructure/ # Persistence, Database
 │ ├─db/
 │ │ ├─conn.py # session.py

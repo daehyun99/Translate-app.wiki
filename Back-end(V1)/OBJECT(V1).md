@@ -40,25 +40,25 @@ graph TD;
 	### Auth
 	- 책임 : 사용자 인증 로직
 	### Register
-	- 책임 : 신규 사용자 등록
+	- 책임 : 사용자 등록 로직
 ### Paper
-- 책임 : 번역 (최상위 객체)
+- 책임 : 논문 정보 (최상위 객체)
 	### File
-	- 책임 : 파일(.pdf, .docx) 관리 
+	- 책임 : 논문 파일(.pdf, .docx) 관리 
 	### Translate
-	- 책임 : 파일 번역 로직
+	- 책임 : 논문 번역 로직
 ### Email
-- 책임 : 이메일 (최상위 객체)
+- 책임 : 이메일 정보 (최상위 객체)
 	### Forms
 	- 책임 : 이메일 전송 폼 관리
 	### Smtp
-	- 책임 : 이메일 실제 전송 로직
+	- 책임 : 이메일 전송 로직
 ### Logger
-- 책임 : 로그 기록 (최상위 객체)
+- 책임 : 로그 정보 (최상위 객체)
 	### Status
 	- 책임 : 상태 정보 관리
-	### Logging
-	- 책임 : 로깅 로직
+	### Record
+	- 책임 : 로그 기록 로직
 
 
 ---
@@ -80,7 +80,7 @@ graph TD;
         | AuthRepository | Persistence | `Database 접근`, `CRUD`, `DAO` | `Auth` | `read_user(uuid)` |
 
 	## Register
-	- 책임 : 신규 사용자 등록 (User 하위 객체)
+	- 책임 : 사용자 등록 로직 (User 하위 객체)
         | 객체 | 계층 | 책임 | 속성 | 메서드 |
         | --- | --- | --- | --- | --- |
         | Register | Domain | `도메인 로직` | `email` | --- |        
@@ -94,7 +94,7 @@ graph TD;
 ---
 
 ## Paper
-- 책임 : 번역 (최상위 객체)
+- 책임 : 논문 정보 (최상위 객체)
     | 객체 | 계층 | 책임 | 속성 | 메서드 |
     | --- | --- | --- | --- | --- |
     | Paper | Domain | `도메인 로직` | --- | --- |
@@ -102,13 +102,13 @@ graph TD;
     | PaperRepository | Persistence | `Database 접근`, `CRUD`, `DAO` | --- | --- |
 
 	## File
-	- 책임 : 파일(.pdf, .docx) 관리 (Paper 하위 객체)
+	- 책임 : 논문 파일(.pdf, .docx) 관리 (Paper 하위 객체)
         | 객체 | 계층 | 책임 | 속성 | 메서드 |
         | --- | --- | --- | --- | --- |
         | File | Domain | `도메인 로직` | `title(name)`, `path` | --- |
         | FileService | Application | `파일 관리 로직` | `File` | `upload_file()`, `delete_file()` |
 	## Translate
-	- 책임 : 파일 번역 로직 (Paper 하위 객체)
+	- 책임 : 논문 번역 로직 (Paper 하위 객체)
         | 객체 | 계층 | 책임 | 속성 | 메서드 |
         | --- | --- | --- | --- | --- |
         | Translate | Domain | `도메인 로직` | `engine`, `prompt_version` | --- |
@@ -117,7 +117,7 @@ graph TD;
         | Prompt | `None(common/)` | `번역 프롬프트 로드` | `Translate` | `load_prompt_path()` |
 ---
 ## Email
-- 책임 : 이메일 (최상위 객체)
+- 책임 : 이메일 정보 (최상위 객체)
     | 객체 | 계층 | 책임 | 속성 | 메서드 |
     | --- | --- | --- | --- | --- |
     | Email | Domain | `도메인 로직` | `subject`, `body`, `attachment` | --- |
@@ -131,7 +131,7 @@ graph TD;
         | Form | Domain | `메일 템플릿 양식` | `subject`, `body`, `attachment`, `survey_form_url` | --- |
         | FormService | Application | --- | `Form` | `create_id_pw_form()`, `create_translate_form()` |
 	## Smtp
-	- 책임 : 이메일 실제 전송 로직 (Email 하위 객체)
+	- 책임 : 이메일 전송 로직 (Email 하위 객체)
         | 객체 | 계층 | 책임 | 속성 | 메서드 |
         | --- | --- | --- | --- | --- |
         | Smtp | Domain | `도메인 로직` | `sender(host)`, `receiver`, `smtp_server`, `smtp_port`, `login_id`, `login_pw` | --- |
@@ -141,11 +141,11 @@ graph TD;
 
 ---
 ## Logger
-- 책임 : 로그 기록 (최상위 객체)
+- 책임 : 로그 정보 (최상위 객체)
     | 객체 | 계층 | 책임 | 속성 | 메서드 |
     | --- | --- | --- | --- | --- |
     | Logger | Domain | `도메인 로직` | `layer`, `log_type`, `status`, `msg`, `error`, `data` | --- |
-    | LoggerService | Application | `로깅 로직` | `Logger`, `LoggerRepository`, `StatusService` , `LoggingService`| `logging()` |
+    | LoggerService | Application | `로깅 로직` | `Logger`, `LoggerRepository`, `StatusService` , `RecordService`| `record()` |
     | LoggerRepository | Persistence | `Database 접근`, `CRUD` | --- | `request()`, `response()`, `fail()`, `error()` |
 	## Status
 	- 책임 : 상태 정보 관리 (Logger 하위 객체)
@@ -156,10 +156,10 @@ graph TD;
         | Request | `None(core/)` | --- | `Status` | --- |
         | Response | `None(core/)` | --- | `Status` | --- |
         | Exception | `None(core/)` | --- | `Status` | --- |
-	## Logging 
-	- 책임 : 로깅 로직 (Logger 하위 객체)
+	## Record
+	- 책임 : 로그 기록 로직 (Logger 하위 객체)
         | 객체 | 계층 | 책임 | 속성 | 메서드 |
         | --- | --- | --- | --- | --- |
-        | Logging | Domain | `도메인 로직` | --- | --- |
-        | LoggingService | Application | --- | --- | `logging_request()`, `logging_response()` |
+        | Record | Domain | `도메인 로직` | --- | --- |
+        | RecordService | Application | --- | --- | `record_request()`, `record_response()` |
         | Masking | `None(common/)` | `로그 마스킹 처리` | --- | `masking()` |
