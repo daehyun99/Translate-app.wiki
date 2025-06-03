@@ -1,5 +1,14 @@
 (수정 중) [관련 이슈](https://github.com/daehyun99/Using-AI-Tools-Back/issues/67)
 ---
+```mermaid
+graph TD;
+    subgraph Object
+        A["최상위 객체"] <--> B["하위 객체(정보)"]; 
+        A["최상위 객체"] <--> C["하위 객체(로직)"];
+        A["최상위 객체"] <--> D["관련 객체('common/')"]; 
+     end  
+```
+
 ## 객체 목록
 ### User
 - 책임 : 사용자 정보(최상위 객체)
