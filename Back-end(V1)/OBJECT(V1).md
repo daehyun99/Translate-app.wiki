@@ -117,11 +117,11 @@
 	- 책임 : 상태 정보 관리 (Logger 하위 객체)
         | 객체 | 계층 | 책임 | 속성 | 메서드 |
         | --- | --- | --- | --- | --- |
-        | Status | Domain | `도메인 로직` | `StatusCode, `Service`, `DetailCode` | --- |
+        | Status | Domain | `도메인 로직` | `StatusCode`, `Service`, `DetailCode` | --- |
         | StatusService | Application | `Status`, `Request`, `Response`, `Exception` | --- | --- |
-        | Request | `None(core/)` | `Status` | --- | --- |
-        | Response | `None(core/)` | `Status` | --- | --- |
-        | Exception | `None(core/)` | `Status` | --- | --- |
+        | Request | `None(core/)` | --- | `Status` | --- |
+        | Response | `None(core/)` | --- | `Status` | --- |
+        | Exception | `None(core/)` | --- | `Status` | --- |
 	## Logging 
 	- 책임 : 로깅 로직 (Logger 하위 객체)
         | 객체 | 계층 | 책임 | 속성 | 메서드 |
