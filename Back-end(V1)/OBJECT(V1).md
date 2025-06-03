@@ -118,7 +118,7 @@
         | 객체 | 계층 | 책임 | 속성 | 메서드 |
         | --- | --- | --- | --- | --- |
         | Status | Domain | `도메인 로직` | `StatusCode`, `Service`, `DetailCode` | --- |
-        | StatusService | Application | `Status`, `Request`, `Response`, `Exception` | --- | --- |
+        | StatusService | Application | --- | `Status`, `Request`, `Response`, `Exception` | --- |
         | Request | `None(core/)` | --- | `Status` | --- |
         | Response | `None(core/)` | --- | `Status` | --- |
         | Exception | `None(core/)` | --- | `Status` | --- |
