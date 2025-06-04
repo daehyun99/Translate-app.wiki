@@ -1,6 +1,16 @@
 (수정 중) [관련 이슈](https://github.com/daehyun99/Using-AI-Tools-Back/issues/67)
 ---
-## 객체 목록
+## 객체 전체 목록
+| User | Domain | `User 정보 관리`, <br>`User 상태 변경` | `id: str`, <br>`pw: str`, <br>`email: str`, <br>`service_enabled: bool` | `is_service_enabled(id: User.id)` |
+| UserService| Application | `고수준 UseCase 조율 및 관리(회원가입 전체 로직)` | `User`, <br>`Validator`, <br>`ValidatorService`, `RegisterService`, `EmailService` | `sign_up(email: User.email)` |
+| UserRepository | Persistence | `User 객체의 영속성 관리`, <br>`Database 추상화`, <br>`DAO`, <br>`CRUD` | `User` | `create_user(user: User)`, <br>`read_user(user: User)`, <br>`update_user(user: User)`, <br>`delete_user(user: User)` |
+| Validator | `None(common/)` | `사용자 입력 형식 검증` | `User` | `is_valid_email(email: User.email)` |
+| ValidatorService | Application | `사용자 입력 중복 검증` | `UserRepository` | `is_unique_email(email: User.email)` |
+| Auth |
+| Register |
+
+--- 
+
 ### User
 - 책임 : 사용자 정보(최상위 객체)
 ### Auth
